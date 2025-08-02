@@ -1,0 +1,44 @@
+/* FORCE REMOVE ALL UNDERLINES - NUCLEAR OPTION */
+* {
+  text-decoration: none !important;
+  text-decoration-line: none !important;
+  text-decoration-style: none !important;
+  text-decoration-color: transparent !important;
+  text-decoration-thickness: 0px !important;
+  text-underline-offset: 0px !important;
+  border-bottom: none !important;
+  box-shadow: none !important;
+}
+
+a, a:link, a:visited, a:hover, a:active, a:focus {
+  text-decoration: none !important;
+  text-decoration-line: none !important;
+  border-bottom: none !important;
+  box-shadow: none !important;
+}
+
+/* React Router specific */
+[data-reach-router-link], [data-rr-ui-link] {
+  text-decoration: none !important;
+  text-decoration-line: none !important;
+}
+
+/* Tailwind overrides */
+.underline, .hover\:underline, .focus\:underline, .active\:underline {
+  text-decoration: none !important;
+  text-decoration-line: none !important;
+}
+
+/* All blue text classes */
+.text-blue-600, .text-blue-800, .hover\:text-blue-800 {
+  text-decoration: none !important;
+  text-decoration-line: none !important;
+  border-bottom: none !important;
+}
+
+/* All interactive elements */
+button, span, div, p, h1, h2, h3, h4, h5, h6 {
+  text-decoration: none !important;
+  text-decoration-line: none !important;
+  border-bottom: none !important;
+}

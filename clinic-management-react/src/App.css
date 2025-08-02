@@ -1,0 +1,115 @@
+* {
+  text-decoration: none !important;
+}
+
+a, a:hover, a:focus, a:active, a:visited {
+  text-decoration: none !important;
+}
+
+.underline {
+  text-decoration: none !important;
+}
+
+.no-underline {
+  text-decoration: none !important;
+}
+
+span, div, p, h1, h2, h3, h4, h5, h6, button, input, label {
+  text-decoration: none !important;
+}
+
+/* Suppression spécifique des soulignements Tailwind */
+.text-blue-600, .text-blue-700, .text-blue-800, .text-primary-600, .text-primary-800 {
+  text-decoration: none !important;
+}
+
+/* Suppression des soulignements sur les liens de navigation */
+nav a, .nav-link, .menu-item {
+  text-decoration: none !important;
+}
+
+#root {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0;
+  text-align: left;
+}
+
+.logo {
+  height: 3rem;
+  width: 3rem;
+  will-change: filter;
+  transition: filter 300ms;
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  height: 4rem;
+}
+
+.brand-text {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* Carrousel 2 colonnes */
+.carousel-container {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  width: 100%;
+  margin-bottom: 2rem;
+}
+
+.carousel-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.carousel-image {
+  width: 250px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.carousel-image:hover {
+  transform: scale(1.05);
+}

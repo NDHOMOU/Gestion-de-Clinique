@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    text-decoration: none !important;
+  }
+  
+  a, a:hover, a:focus, a:active, a:visited {
+    text-decoration: none !important;
+  }
+}
+
+@layer components {
+  .text-blue-600, .text-blue-800, .hover\:text-blue-800 {
+    text-decoration: none !important;
+  }
+}
+
+@layer utilities {
+  .no-underline {
+    text-decoration: none !important;
+  }
+  
+  .underline {
+    text-decoration: none !important;
+  }
+}
